@@ -1,0 +1,32 @@
+# Learning Foundation
+
+**Open the hub:** https://cbaird26.github.io/learning-foundation/
+
+The front door to a family of free, Khan Academy-style self-study schools. Each school is a complete path of courses
+from the basics to the frontier of its field, with lessons, worked examples, practice that checks your answers,
+quizzes, exams, mastery levels, an error log and a tutor prompt for every lesson.
+
+| School | Path | Courses |
+| --- | --- | --- |
+| [Coding Learning Foundation](https://cbaird26.github.io/coding-learning-foundation/) | Kindergarten to a software engineering job | 63 |
+| [Finance Learning Foundation](https://cbaird26.github.io/finance-learning-foundation/) | Kindergarten to the CFA Program | 63 |
+| [Law School Learning Foundation](https://cbaird26.github.io/law-school-learning-foundation/) | Kindergarten to the bar exam | 67 |
+| [Med School Learning Foundation](https://cbaird26.github.io/med-school-learning-foundation/) | Kindergarten to the USMLE | 74 |
+| [Metaphysics Learning Foundation](https://cbaird26.github.io/metaphysics-learning-foundation/) | Kindergarten to graduate study | 63 |
+| [ToE Learning Foundation](https://cbaird26.github.io/toe-learning-foundation/) | Algebra to quantum field theory and general relativity | 39 |
+
+More subjects are on the way.
+
+## Your progress in one place
+
+Every school saves your progress in your own browser, and all of them live on the same site, so the hub can add it up:
+mastery points, skills that are Proficient or Mastered, study days this week and errors waiting to be repaired, plus a
+Continue button for the school you studied most recently. Nothing is uploaded. Another browser or device starts fresh.
+
+## Adding a school
+
+The school list is the `school-data` block near the end of `index.html`. Add one entry with the school's title, link,
+storage key prefix (the part before `-progress-v1`), course count, stages and a short description. The cards, the
+headline sentence, the start-here picks and the progress totals all update from that list.
+
+Self-study only: scores do not award credit, degrees or any credential.
