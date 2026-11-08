@@ -14,6 +14,7 @@ quizzes, exams, mastery levels, an error log and a tutor prompt for every lesson
 | [Law School Learning Foundation](https://cbaird26.github.io/law-school-learning-foundation/) | Kindergarten to the bar exam | 67 |
 | [Med School Learning Foundation](https://cbaird26.github.io/med-school-learning-foundation/) | Kindergarten to the USMLE | 74 |
 | [Metaphysics Learning Foundation](https://cbaird26.github.io/metaphysics-learning-foundation/) | Kindergarten to graduate study | 63 |
+| [Neuroscience Learning Foundation](https://cbaird26.github.io/neuroscience-learning-foundation/) | Kindergarten to graduate research in neuroscience and cognitive science | 70 |
 | [ToE Learning Foundation](https://cbaird26.github.io/toe-learning-foundation/) | Algebra to quantum field theory and general relativity | 39 |
 
 More subjects are on the way.
