@@ -12,6 +12,7 @@ quizzes, exams, mastery levels, an error log and a tutor prompt for every lesson
 | [Coding Learning Foundation](https://cbaird26.github.io/coding-learning-foundation/) | Kindergarten to a software engineering job | 63 |
 | [Finance Learning Foundation](https://cbaird26.github.io/finance-learning-foundation/) | Kindergarten to the CFA Program | 63 |
 | [Law School Learning Foundation](https://cbaird26.github.io/law-school-learning-foundation/) | Kindergarten to the bar exam | 67 |
+| [Mathematics Learning Foundation](https://cbaird26.github.io/learning-foundation/mathematics/) | Kindergarten to PhD qualifying exams in mathematics | 64 |
 | [Med School Learning Foundation](https://cbaird26.github.io/med-school-learning-foundation/) | Kindergarten to the USMLE | 74 |
 | [Metaphysics Learning Foundation](https://cbaird26.github.io/metaphysics-learning-foundation/) | Kindergarten to graduate study | 63 |
 | [Neuroscience Learning Foundation](https://cbaird26.github.io/neuroscience-learning-foundation/) | Kindergarten to graduate research in neuroscience and cognitive science | 70 |
