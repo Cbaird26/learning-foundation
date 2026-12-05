@@ -11,6 +11,7 @@ quizzes, exams, mastery levels, an error log and a tutor prompt for every lesson
 | [AI Learning Foundation](https://cbaird26.github.io/ai-learning-foundation/) | Kindergarten to graduate research in AI and machine learning | 66 |
 | [Coding Learning Foundation](https://cbaird26.github.io/coding-learning-foundation/) | Kindergarten to a software engineering job | 63 |
 | [Economics Learning Foundation](https://cbaird26.github.io/learning-foundation/economics/) | Kindergarten to PhD qualifying exams in economics | 66 |
+| [Electrical and Computer Engineering Learning Foundation](https://cbaird26.github.io/learning-foundation/electrical-and-computer-engineering/) | Kindergarten to the FE and PE exams | 73 |
 | [Finance Learning Foundation](https://cbaird26.github.io/finance-learning-foundation/) | Kindergarten to the CFA Program | 63 |
 | [Law School Learning Foundation](https://cbaird26.github.io/law-school-learning-foundation/) | Kindergarten to the bar exam | 67 |
 | [Mathematics Learning Foundation](https://cbaird26.github.io/learning-foundation/mathematics/) | Kindergarten to PhD qualifying exams in mathematics | 64 |
