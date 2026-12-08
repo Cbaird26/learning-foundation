@@ -8,6 +8,7 @@ quizzes, exams, mastery levels, an error log and a tutor prompt for every lesson
 
 | School | Path | Courses |
 | --- | --- | --- |
+| [Accounting Learning Foundation](https://cbaird26.github.io/learning-foundation/accounting/) | Kindergarten to the CPA Exam | 66 |
 | [AI Learning Foundation](https://cbaird26.github.io/ai-learning-foundation/) | Kindergarten to graduate research in AI and machine learning | 66 |
 | [Coding Learning Foundation](https://cbaird26.github.io/coding-learning-foundation/) | Kindergarten to a software engineering job | 63 |
 | [Economics Learning Foundation](https://cbaird26.github.io/learning-foundation/economics/) | Kindergarten to PhD qualifying exams in economics | 66 |
