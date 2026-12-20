@@ -11,6 +11,7 @@ quizzes, exams, mastery levels, an error log and a tutor prompt for every lesson
 | [Accounting Learning Foundation](https://cbaird26.github.io/learning-foundation/accounting/) | Kindergarten to the CPA Exam | 66 |
 | [Actuarial Science Learning Foundation](https://cbaird26.github.io/learning-foundation/actuarial-science/) | Kindergarten to the ASA exams | 66 |
 | [AI Learning Foundation](https://cbaird26.github.io/ai-learning-foundation/) | Kindergarten to graduate research in AI and machine learning | 66 |
+| [Architecture Learning Foundation](https://cbaird26.github.io/learning-foundation/architecture/) | Kindergarten to the ARE | 65 |
 | [Coding Learning Foundation](https://cbaird26.github.io/coding-learning-foundation/) | Kindergarten to a software engineering job | 63 |
 | [Economics Learning Foundation](https://cbaird26.github.io/learning-foundation/economics/) | Kindergarten to PhD qualifying exams in economics | 66 |
 | [Electrical and Computer Engineering Learning Foundation](https://cbaird26.github.io/learning-foundation/electrical-and-computer-engineering/) | Kindergarten to the FE and PE exams | 73 |
