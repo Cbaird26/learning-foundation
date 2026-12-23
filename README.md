@@ -22,6 +22,7 @@ quizzes, exams, mastery levels, an error log and a tutor prompt for every lesson
 | [Metaphysics Learning Foundation](https://cbaird26.github.io/metaphysics-learning-foundation/) | Kindergarten to graduate study | 63 |
 | [Neuroscience Learning Foundation](https://cbaird26.github.io/neuroscience-learning-foundation/) | Kindergarten to graduate research in neuroscience and cognitive science | 70 |
 | [Nursing Learning Foundation](https://cbaird26.github.io/learning-foundation/nursing/) | Kindergarten to the NCLEX-RN | 60 |
+| [Pharmacy Learning Foundation](https://cbaird26.github.io/learning-foundation/pharmacy/) | Kindergarten to the NAPLEX | 82 |
 | [Psychology Learning Foundation](https://cbaird26.github.io/learning-foundation/psychology/) | Kindergarten to the EPPP | 70 |
 | [Public Health Learning Foundation](https://cbaird26.github.io/learning-foundation/public-health/) | Kindergarten to the CPH exam | 77 |
 | [ToE Learning Foundation](https://cbaird26.github.io/toe-learning-foundation/) | Algebra to quantum field theory and general relativity | 39 |
